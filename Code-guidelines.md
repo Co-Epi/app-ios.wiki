@@ -8,3 +8,5 @@
 - Prefer explicit type declarations for instance variables.
 - Use readable names.
 - If something is difficult to understand, add some documentation.
+- Preferred to avoid storyboards (open to discussion)
+- Prefer XIBs. For now use SwiftUI only for simple UIs or if feeling confident that there will be no bugs.
