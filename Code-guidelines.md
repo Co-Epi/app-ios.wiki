@@ -1,3 +1,4 @@
+- Use Swift.
 - Keep it simple!
 - Keep functions and classes reasonably short.
 - Minimize side effects.
