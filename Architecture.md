@@ -1,0 +1,5 @@
+- RxSwift
+- MVVM
+- Dependency injection (Dip)
+- Core Data
+- UI with XIB or SwiftUI
