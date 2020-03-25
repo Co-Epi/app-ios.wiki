@@ -3,3 +3,4 @@
 - Dependency injection (Dip)
 - Core Data
 - UI with XIB or SwiftUI
+- Swift Package Manager. Use CocoaPods as fallback for binaries or resources until SPM supports them.
