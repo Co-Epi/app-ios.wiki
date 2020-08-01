@@ -1,6 +1,7 @@
 - RxSwift
 - MVVM
-- Dependency injection (Dip)
-- Core Data
+- SQlite
+- Dependency injection with Dip
 - UI with XIB or SwiftUI
 - Swift Package Manager. Use CocoaPods as fallback for binaries or resources until SPM supports them.
+- The domain logic, networking and database is in a Rust library, shared with Android.
